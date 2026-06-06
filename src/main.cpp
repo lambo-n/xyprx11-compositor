@@ -14,8 +14,8 @@
 #else
 #include <xcb/composite.h>
 #include <xcb/damage.h>
-#include <xcb/icccm.h>
-#include <xcb/keysyms.h>
+#include <xcb/xcb_icccm.h>
+#include <xcb/xcb_keysyms.h>
 #include <xcb/render.h>
 #include <xcb/xcb.h>
 #include <xcb/xfixes.h>
